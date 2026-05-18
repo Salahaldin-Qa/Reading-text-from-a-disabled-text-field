@@ -18,6 +18,6 @@ public class Main {
 
         System.out.println("Text on Disabled Button: " + buttonText);
 
-        //driver.quit();
+        driver.quit();
     }
 }
